@@ -62,20 +62,20 @@
   },
   "teachers": {
     "form1": {
-      "Agriculture": "T. Lungu-",
-      "Bible Knowledge": "E. Mwango",
-      "Biology": "J. Lodzeni",
-      "Chemistry": "P. Kalonga",
-      "Chichewa": "S. Kachulu/L. Chinamale",
+      "Agriculture": "-",
+      "Bible Knowledge": "-",
+      "Biology": "-",
+      "Chemistry": "-",
+      "Chichewa": "-",
       "Computer Studies": "-",
-      "English": "J. Zebron/G.H. Banda",
+      "English": "-",
       "French": "-",
-      "Geography": "Chimtenga",
-      "History": "G.H. Banda",
+      "Geography": "-",
+      "History": "-",
       "Home Economics": "-",
-      "Mathematics": "N. Chimalizeni",
-      "Physics": "P. Kalonga",
-      "Social/Life": "P. Chakhaza"
+      "Mathematics": "-",
+      "Physics": "-",
+      "Social/Life": "-"
     },
     "form2": {
       "Agriculture": "S. Mkupatira",
