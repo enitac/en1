@@ -2,7 +2,7 @@
   "term": "1",
   "year": "2027",
   "generalComment": "",
-  "nextTermOpens": "20th April,2026",
+  "nextTermOpens": "4th January,2027",
   "fees": "MK50,000.00",
   "gradeKeyLower": {
     "A": 80,
@@ -62,20 +62,20 @@
   },
   "teachers": {
     "form1": {
-      "Agriculture": "-",
-      "Bible Knowledge": "-",
-      "Biology": "-",
-      "Chemistry": "-",
-      "Chichewa": "-",
+      "Agriculture": "T. Lungu",
+      "Bible Knowledge": "H. Chawinga",
+      "Biology": "L. Dickson",
+      "Chemistry": "P. Kalonga",
+      "Chichewa": "M. Dzekedzeke/S. Kachulu",
       "Computer Studies": "-",
-      "English": "-",
+      "English": "L.O.D. Kamisa/L. Dickson",
       "French": "-",
-      "Geography": "-",
-      "History": "-",
+      "Geography": "G. Chigwe",
+      "History": "L.O.D Kamisa",
       "Home Economics": "-",
-      "Mathematics": "-",
-      "Physics": "-",
-      "Social/Life": "-"
+      "Mathematics": "P. Kalonga",
+      "Physics": "M. Amidu",
+      "Social/Life": "I. Mambo"
     },
     "form2": {
       "Agriculture": "-",
