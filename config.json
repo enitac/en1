@@ -214,7 +214,10 @@
       "Geography": false,
       "History": false,
       "Social/Life": false,
-      "Mathematics": false
+      "Mathematics": false,
+      "Home Economics": true,
+      "French": true,
+      "Computer Studies": true
     },
     "form1": {
       "Computer Studies": true,
