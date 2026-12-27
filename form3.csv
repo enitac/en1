@@ -1,7 +1,7 @@
 STUDENT'S NAME,Exam Number,Sex,Date of Birth,SN,Agriculture,Bible Knowledge,Biology,Chemistry,Chichewa,Computer Studies,English,French,Geography,History,Home Economics,Mathematics,Physics,Social/Life
 AISHA WATINI,M01/001,F,,,,,,,,,,,,,,,,
 ALICE CHIMPHANJE,M01/002,F,,,12,,16,,,,12,,,,,,,
-ALIFOSINA MAPIRA,M01/003,F,,,23,,53,,,,0,,,,,32,,
+ALIFOSINA MAPIRA,M01/003,F,,,23,,53,,,,0,,,,,32,,12
 ANGELLA MACHILIKA,M01/004,F,,,33,,63,,,,39,,,,,58,43,
 AUDETA GAMBULA,M01/005,F,,,,,,,,,,,,,,,,
 BERTHA NKHOMA,M01/006,F,,,11,,04,,,,16,,,,,6,,
@@ -90,7 +90,7 @@ JOSEPHY STANIEL,M01/088,M,,,09,,20,,,,13,,,,,2,,
 KELVIN KAMBALAME,M01/089,M,,,36,,62,,,,26,,,,,54,,
 KINGSLY KAMAKOKO,M01/090,M,,,40,,62,,,,19,,,,,26,59,
 KINGSLY MVURA,M01/091,M,,,35,,53,,,,33,,,,,47,34,
-KONDWANI BANDA,M01/092,M,,,07,,05,,,,09,,,,,6,,
+KONDWANI BANDA,M01/092,M,,,07,,05,,,,09,,,,,6,,9
 KONDWANI CILIA,M01/093,M,,,01,,,,,,,,,,,0,,
 KWITANA LONJEZO,M01/094,M,,,37,,51,,,,22,,,,,85,55,
 LOJAKI GRIEF,M01/095,M,,,17,,15,,,,12,,,,,27,23,
@@ -121,4 +121,4 @@ TIYAMIKE MAKOZA,M01/119,M,,,19,,,,,,17,,,,,21,17,
 WATSON MWIWA,M01/120,M,,,11,,,,,,14,,,,,,,
 YAMIKANI WATSON,M01/121,M,,,27,,30,,,,21,,,,,43,,
 YANKHO BANDA,M01/122,M,,,17,,40,,,,24,,,,,11,,
-YOHANE ELISA,M01/123,M,,,18,,28,,,,19,,,,,22,,
+YOHANE ELISA,M01/123,M,,,18,,28,,,,19,,,,,22,,3
