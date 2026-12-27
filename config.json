@@ -194,16 +194,18 @@
   },
   "locks": {
     "form2": {
-      "Agriculture": true,
-      "Bible Knowledge": true,
-      "Biology": true,
-      "Chemistry": true,
-      "Chichewa": true,
-      "English": true,
-      "Geography": true,
-      "History": true,
-      "Mathematics": true,
-      "Social/Life": true
+      "Agriculture": false,
+      "Bible Knowledge": false,
+      "Biology": false,
+      "Chemistry": false,
+      "Chichewa": false,
+      "English": false,
+      "Geography": false,
+      "History": false,
+      "Mathematics": false,
+      "Social/Life": false,
+      "Computer Studies": true,
+      "French": true
     },
     "form3": {
       "Chemistry": false,
@@ -214,7 +216,16 @@
       "Social/Life": false,
       "Mathematics": false
     },
-    "form1": {}
+    "form1": {
+      "Computer Studies": true,
+      "Home Economics": true,
+      "French": true
+    },
+    "form4": {
+      "Home Economics": true,
+      "French": true,
+      "Computer Studies": true
+    }
   },
   "passwordEnabled": false,
   "sneColumnVisible": false,
