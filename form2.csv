@@ -1,6 +1,6 @@
 STUDENT'S NAME,Exam Number,Sex,Date of Birth,SN,Agriculture,Bible Knowledge,Biology,Chemistry,Chichewa,Computer Studies,English,French,Geography,History,Home Economics,Mathematics,Physics,Social/Life
 BLESSINGS FLORENCE,J02/001,F,01/01/2011,-,-,,-,-,-,-,15,-,11,-,-,-,-,-
-ELIAS EVELESS,J02/002,F,01/01/2011,-,-,5,-,-,-,-,15,-,-,-,-,-,-,-
+ELIAS EVELESS,J02/002,F,01/01/2011,-,-,5,-,-,-,-,15,-,08,-,-,-,-,-
 EMMA KAJIYA,J02/003,F,01/01/2011,-,-,,-,-,-,-,,-,23,-,-,-,-,-
 ESTON ALINAFE,J02/004,F,01/01/2011,-,-,,-,-,-,-,22,-,-,-,-,-,-,-
 GOSTINO TOWERA,J02/005,F,01/01/2011,-,-,,-,-,-,-,12,-,12,-,-,-,-,-
@@ -18,8 +18,8 @@ SYMON GRACE,J02/016,F,01/01/2011,-,-,31,-,-,-,-,33,-,28,-,-,-,-,-
 TONNY CHIFUNDO ZIMBAH,J02/017,F,01/01/2011,-,-,7,-,-,-,-,24,-,26,-,-,-,-,-
 VICTON FELISTERS PATIENCE,J02/018,F,01/01/2011,-,-,,-,-,-,-,33,-,35,-,-,-,-,-
 WEZZIE GEORGE VITUMBIKO,J02/019,F,01/01/2011,-,-,,-,-,-,-,9,-,12,-,-,-,-,-
-BAULENI SAMUEL,J02/020,M,01/01/2011,-,-,24,-,-,-,-,28,-,-,-,-,-,-,-
-CHAZIYA NELSON MPHOYO,J02/021,M,01/01/2011,-,-,,-,-,-,-,21,-,-,-,-,-,-,-
+BAULENI SAMUEL,J02/020,M,01/01/2011,-,-,24,-,-,-,-,28,-,25,-,-,-,-,-
+CHAZIYA NELSON MPHOYO,J02/021,M,01/01/2011,-,-,,-,-,-,-,21,-,34,-,-,-,-,-
 CHINOMBA KINWELL,J02/022,M,01/01/2011,-,-,,-,-,-,-,26,-,28,-,-,-,-,-
 CHIWAYA ARTHUR,J02/023,M,01/01/2011,-,-,34,-,-,-,-,37,-,46,-,-,-,-,-
 HAZWELL STUART JUSTIN,J02/024,M,01/01/2011,-,-,,-,-,-,-,23,-,31,-,-,-,-,-
@@ -35,4 +35,4 @@ MASALA KINGSLEY,J02/033,M,01/01/2011,-,-,,-,-,-,-,28,-,24,-,-,-,-,-
 MCLOUD DINGDONG,J02/034,M,01/01/2011,-,-,,-,-,-,-,25,-,50,-,-,-,-,-
 RASHIDI JAMES,J02/035,M,01/01/2011,-,-,,-,-,-,-,21,-,13,-,-,-,-,-
 SYMON FRANCIS,J02/036,M,01/01/2011,-,-,,-,-,-,-,15,-,-,-,-,-,-,-
-WYSON HOPESEEN,J02/037,M,01/01/2011,-,-,6,-,-,-,-,28,-,-,-,-,-,-,-
+WYSON HOPESEEN,J02/037,M,01/01/2011,-,-,6,-,-,-,-,28,-,20,-,-,-,-,-
